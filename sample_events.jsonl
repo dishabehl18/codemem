@@ -1,0 +1,3 @@
+{"id":"e1","kind":"decision","topic":"database","text":"Use MongoDB as the database"}
+{"id":"e2","kind":"bug","text":"Login fails when email has capital letters; lowercase it first"}
+{"id":"e3","kind":"decision","topic":"database","text":"Moved the database to Postgres"}
